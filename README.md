@@ -23,11 +23,11 @@ Time-series machine learning pipeline for financial market data with **leakage-s
 
 Built around Python and PyTorch with an emphasis on correct chronological evaluation and realistic model testing.
 
-### [Moto Flip Finder](https://github.com/braundm/moto-flip-finder)
+### [MotorEdge](https://github.com/braundm/motoredge)
 
-End-to-end data and machine learning pipeline for **motorcycle price estimation, market analysis and opportunity ranking**.
+Windows desktop app for searching car and motorcycle listings on **OLX and OTOMOTO**, tracking price changes and comparing resale scenarios after repair and other costs.
 
-Includes web scraping, data cleaning, feature engineering, model training, validation and automated reporting.
+Built with React, TypeScript, Tauri, Python and SQLite. Includes a separate ML pipeline for motorcycle price estimation.
 
 ## Tech
 
